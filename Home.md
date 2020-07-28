@@ -1,5 +1,7 @@
 Welcome to the SpringBatch wiki!
 
+This is a Maven Project  
+
 **Reader inspired by this video**
 
 https://www.youtube.com/watch?v=WpQajiHhYzs&list=PLzS3AYzXBoj971zXl9wGZRwCMHIUWfmvC&index=2
